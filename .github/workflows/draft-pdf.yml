@@ -1,0 +1,29 @@
+name: Compile JOSS Paper Draft
+
+on:
+  push:
+    paths:
+      - 'paper.md'
+      - 'paper.bib'
+      - '.github/workflows/draft-pdf.yml'
+  workflow_dispatch:
+
+jobs:
+  build-pdf:
+    name: Build JOSS PDF
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Compile JOSS Draft PDF
+        uses: openjournals/openjournals-draft-action@v2
+        with:
+          journal: 'joss'
+          paper-path: 'paper.md'
+
+      - name: Upload Draft PDF
+        uses: actions/upload-artifact@v4
+        with:
+          name: paper
+          path: paper.pdf

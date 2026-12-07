@@ -3,7 +3,7 @@ message: "If you use this software, please cite it as below."
 authors:
   - family-names: "Sharma"
     given-names: "Vansh"
-    orcid: "https://orcid.org/0009-0002-1825-0097"
+    orcid: "https://orcid.org/0009-0000-4805-8816"
   - family-names: "Jain"
     given-names: "Priyanshi"
 title: "OrganoidEnv: An Open, Ablatable Spiking Testbed for Studying Metabolic and Homeostatic Constraints in Organoid-Inspired Closed-Loop Reinforcement Learning"

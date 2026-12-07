@@ -11,11 +11,11 @@ long_description = open(readme_path, encoding="utf-8").read() if os.path.exists(
 
 setup(
     name="organoid_rl",
-    version="1.0.0",
+    version="1.2.2",
     description="OrganoidEnv: A Stabilized Reinforcement Learning Environment for Biological Spiking Networks",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    author="Vansh Sharma, Dr. Seema Malik",
+    author="Vansh Sharma, Priyanshi Jain",
     author_email="sharmavansh1409@gmail.com",
     license="MIT",
     url="https://github.com/vansh7nvc/Organoid-Intelligence-gym-",

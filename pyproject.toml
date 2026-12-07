@@ -4,14 +4,14 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "organoid_rl"
-version = "1.2.1"
+version = "1.2.2"
 description = "OrganoidEnv: An Open, Ablatable Spiking Testbed for Studying Metabolic and Homeostatic Constraints in Organoid-Inspired Closed-Loop Reinforcement Learning"
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
 authors = [
     { name = "Vansh Sharma", email = "sharmavansh1409@gmail.com" },
-    { name = "Dr. Seema Malik" }
+    { name = "Priyanshi Jain" }
 ]
 keywords = [
     "neuromorphic-computing",

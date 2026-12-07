@@ -1,0 +1,26 @@
+{
+  "title": "OrganoidEnv: An Open, Ablatable Spiking Testbed for Studying Metabolic and Homeostatic Constraints in Organoid-Inspired Closed-Loop Reinforcement Learning",
+  "upload_type": "software",
+  "license": "MIT",
+  "version": "1.2.2",
+  "publication_date": "2026-12-07",
+  "creators": [
+    {
+      "name": "Sharma, Vansh",
+      "orcid": "0009-0002-1825-0097"
+    },
+    {
+      "name": "Jain, Priyanshi"
+    }
+  ],
+  "keywords": [
+    "neuromorphic-computing",
+    "spiking-neural-networks",
+    "reinforcement-learning",
+    "brian2",
+    "gymnasium",
+    "computational-neuroscience",
+    "organoid-intelligence",
+    "three-factor-plasticity"
+  ]
+}

@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.2.2] - 2026-12-07
+
+### Fixed
+- **CI & Packaging**: Pinned `numpy>=1.24.0,<2.4` for Brian2 compatibility, guarded Windows MinGW compiler flags in `sanity_check.py`, and updated the GitHub Actions Python matrix to `3.10` and `3.11`.
+- **Zenodo Archival Metadata**: Added `.zenodo.json` and updated author citation metadata (`Vansh Sharma`, `Priyanshi Jain`) across `CITATION.cff`, `pyproject.toml`, `setup.py`, and `organoid_rl/__init__.py`.
+
 ## [1.2.1] - 2026-11-26
 
 ### Changed

@@ -51,6 +51,14 @@ General-purpose spiking simulators such as Brian2 [@stimberg2019brian] offer exp
 - **Single-Flag Ablation API**: All core mechanisms are controlled independently via constructor flags (`use_metabolism`, `use_stabilizer`, `use_plasticity`, `use_dual_trace`, `use_pruning`) on `OrganoidEnv`, exposing a 21D `float32` observation vector (10D neural rates + 11D spatial/proximity/velocity state) and `Discrete(8)` motor actions.
 - **Interactive 3D Workbench & Reproducibility (`organoid_rl/platform/`, `scripts/`)**: A multi-session FastAPI + WebSocket server (`SessionManager` with LRU/TTL eviction) streams real-time 500-neuron spikes and telemetry to a Three.js WebGL interface. Headless scripts support parallel multi-seed benchmarking, 2D stability phase sweeps, non-parametric statistical analysis, Docker execution, and automated verification (`pytest` + `verify_reproducibility.py`).
 
+# Research Impact Statement
+
+`OrganoidEnv` provides an immediately usable, reproducible software testbed for researchers working at the intersection of computational neuroscience, neuromorphic engineering, and reinforcement learning. By packaging an exact C99-accelerated spiking simulator (`191.3x` faster than pure Brian2 with $|\Delta v| \le 1.42 \times 10^{-14}\text{ mV}$ agreement), deterministic 12-key checkpointing, and orthogonal single-flag biophysical ablations into a standard Gymnasium interface, the package lowers the barrier to running controlled multi-seed ablation studies on homeostatic and metabolic constraints. The software is archived on Zenodo (`10.5281/zenodo.24922148`), verified continuously across Linux and Windows in GitHub Actions CI, and includes an interactive 3D workbench and Google Colab notebook for teaching, prototyping, and exploratory analysis.
+
+# AI Usage Disclosure
+
+Generative AI coding assistants were used during software development, documentation drafting, and preparation of this manuscript to accelerate boilerplate implementation, refactoring, and formatting. All generated code, mathematical equations, C99 numerical kernels, and manuscript statements were independently reviewed, executed, and verified by the authors against the Brian2 reference simulator, automated `pytest` suites, and deterministic reproducibility checks.
+
 # Acknowledgements
 
 We thank the open-source communities behind Brian2, Gymnasium, PyTorch, and FastAPI for providing the foundational tooling upon which `OrganoidEnv` is built.

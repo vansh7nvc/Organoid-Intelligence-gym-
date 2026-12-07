@@ -17,7 +17,7 @@ authors:
   - name: Priyanshi Jain
     affiliation: 1
 affiliations:
-  - name: Independent Researcher
+  - name: School of Engineering & Technology, Vivekananda Institute of Professional Studies - Technical Campus, AU-Block (Outer Ring Road), Pitampura, Delhi-110034, India
     index: 1
 date: 7 December 2026
 bibliography: paper.bib

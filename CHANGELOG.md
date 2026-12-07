@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.2.3] - 2026-12-07
+
+### Fixed
+- **Zenodo ORCID**: Updated Vansh Sharma's ORCID to `0009-0000-4805-8816` in `CITATION.cff` and `.zenodo.json` for automated Zenodo DOI minting.
+
 ## [1.2.2] - 2026-12-07
 
 ### Fixed

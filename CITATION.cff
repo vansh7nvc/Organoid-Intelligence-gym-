@@ -7,7 +7,7 @@ authors:
   - family-names: "Jain"
     given-names: "Priyanshi"
 title: "OrganoidEnv: An Open, Ablatable Spiking Testbed for Studying Metabolic and Homeostatic Constraints in Organoid-Inspired Closed-Loop Reinforcement Learning"
-version: "1.2.2"
+version: "1.2.3"
 date-released: "2026-12-07"
 url: "https://github.com/vansh7nvc/Organoid-Intelligence-gym-"
 repository-code: "https://github.com/vansh7nvc/Organoid-Intelligence-gym-"

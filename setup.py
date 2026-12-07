@@ -11,7 +11,7 @@ long_description = open(readme_path, encoding="utf-8").read() if os.path.exists(
 
 setup(
     name="organoid_rl",
-    version="1.2.2",
+    version="1.2.3",
     description="OrganoidEnv: A Stabilized Reinforcement Learning Environment for Biological Spiking Networks",
     long_description=long_description,
     long_description_content_type="text/markdown",

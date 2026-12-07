@@ -2,7 +2,7 @@
   "title": "OrganoidEnv: An Open, Ablatable Spiking Testbed for Studying Metabolic and Homeostatic Constraints in Organoid-Inspired Closed-Loop Reinforcement Learning",
   "upload_type": "software",
   "license": "MIT",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "publication_date": "2026-12-07",
   "creators": [
     {
